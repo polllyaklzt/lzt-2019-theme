@@ -1,0 +1,1561 @@
+:root {
+  --lzt-bg: #303030;
+  --lzt-panel: #272727;
+  --lzt-panel-2: #2d2d2d;
+  --lzt-border: #2d2d2d;
+  --lzt-border-2: #363636;
+  --lzt-text: #d6d6d6;
+  --lzt-text-strong: #f5f5f5;
+  --lzt-muted: #949494;
+  --lzt-green: #00ba78;
+  --lzt-green-dark: #228e5d;
+  --lzt-red: #ea4c4c;
+  --lzt-radius: 10px;
+  --lzt-btn-radius: 6px;
+}
+
+html.lzt-old-style {
+  background: var(--lzt-bg) !important;
+}
+
+html.lzt-old-style body {
+  background: var(--lzt-bg) !important;
+  color: var(--lzt-text) !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Open Sans", "Helvetica Neue", Arial, sans-serif !important;
+  font-size: 13px !important;
+  line-height: 1.28 !important;
+}
+
+html.lzt-old-style body,
+html.lzt-old-style input,
+html.lzt-old-style select,
+html.lzt-old-style textarea,
+html.lzt-old-style button,
+html.lzt-old-style .button {
+  font-family: -apple-system, BlinkMacSystemFont, "Open Sans", "Helvetica Neue", Arial, sans-serif !important;
+}
+
+html.lzt-old-style ::selection {
+  background: var(--lzt-green-dark) !important;
+  color: #fff !important;
+}
+
+html.lzt-old-style a {
+  text-decoration: none !important;
+}
+
+html.lzt-old-style .muted,
+html.lzt-old-style .u-muted {
+  color: var(--lzt-muted) !important;
+}
+
+html.lzt-old-style .messageText a:not(.username):not(.button):not(.avatar),
+html.lzt-old-style .bbWrapper a:not(.username):not(.button):not(.avatar),
+html.lzt-old-style .signature a,
+html.lzt-old-style #pageDescription a:not(.username),
+html.lzt-old-style .previewContent a,
+html.lzt-old-style .nodeDescription a {
+  color: var(--lzt-green) !important;
+}
+
+html.lzt-old-style .messageText a:not(.username):not(.button):not(.avatar):hover,
+html.lzt-old-style .bbWrapper a:not(.username):not(.button):not(.avatar):hover,
+html.lzt-old-style .signature a:hover,
+html.lzt-old-style #pageDescription a:not(.username):hover {
+  color: #37d69b !important;
+}
+
+html.lzt-old-style header#header {
+  background: var(--lzt-panel) !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+html.lzt-old-style header#header .iosHack {
+  background: var(--lzt-panel) !important;
+}
+
+html.lzt-old-style #navigation,
+html.lzt-old-style #navigation .pageWidth,
+html.lzt-old-style #navigation .pageContent,
+html.lzt-old-style header#header nav,
+html.lzt-old-style .publicTabs,
+html.lzt-old-style .account-links {
+  background: transparent !important;
+}
+
+html.lzt-old-style .publicTabs .navTab a,
+html.lzt-old-style .publicTabs .navTab .PopupControl,
+html.lzt-old-style .publicTabs .navTab .NoPopupGadget {
+  height: 44px !important;
+  line-height: 44px !important;
+  padding: 0 12px !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--lzt-text) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+html.lzt-old-style .publicTabs .navTab a:hover,
+html.lzt-old-style .publicTabs .navTab .PopupControl:hover {
+  background: transparent !important;
+  color: #fff !important;
+}
+
+html.lzt-old-style .marketTab a svg {
+  display: none !important;
+}
+
+html.lzt-old-style #lzt-logo {
+  width: 36px !important;
+  height: 36px !important;
+  margin: 4px 10px 0 0 !important;
+}
+
+html.lzt-old-style .account-links .button {
+  height: 30px !important;
+  line-height: 30px !important;
+  margin: 7px 0 0 !important;
+  padding: 0 15px !important;
+  border: 0 !important;
+  border-radius: var(--lzt-btn-radius) !important;
+  box-shadow: none !important;
+  background-image: none !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+html.lzt-old-style .account-links .button.primary {
+  background: var(--lzt-green-dark) !important;
+  color: var(--lzt-text-strong) !important;
+}
+
+html.lzt-old-style .account-links .button.primary:hover {
+  background: var(--lzt-green) !important;
+}
+
+html.lzt-old-style .account-links .button.signup-btn {
+  background: transparent !important;
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style .account-links .button.signup-btn:hover {
+  background: transparent !important;
+  color: #fff !important;
+}
+
+html.lzt-old-style #searchBar {
+  width: 215px !important;
+  margin: 7px 20px 0 0 !important;
+}
+
+html.lzt-old-style #searchBar .QuickSearchQuery {
+  height: 30px !important;
+  line-height: 30px !important;
+  padding: 0 30px 0 35px !important;
+  border: 0 !important;
+  border-radius: var(--lzt-btn-radius) !important;
+  background: var(--lzt-panel-2) !important;
+  color: var(--lzt-text) !important;
+  font-size: 13px !important;
+  box-shadow: none !important;
+}
+
+html.lzt-old-style #searchBar .QuickSearchQuery::placeholder {
+  color: var(--lzt-muted) !important;
+}
+
+html.lzt-old-style #searchBar .QuickSearchQuery:focus {
+  background: var(--lzt-panel-2) !important;
+  box-shadow: none !important;
+}
+
+html.lzt-old-style .button {
+  height: 34px !important;
+  line-height: 34px !important;
+  padding: 0 15px !important;
+  border: 0 !important;
+  border-radius: var(--lzt-btn-radius) !important;
+  background: var(--lzt-border-2) !important;
+  background-image: none !important;
+  color: var(--lzt-text) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+html.lzt-old-style .button:hover {
+  background: var(--lzt-panel-2) !important;
+  color: #fff !important;
+}
+
+html.lzt-old-style .button.primary,
+html.lzt-old-style .button.cta,
+html.lzt-old-style .button.callToAction {
+  background: var(--lzt-green-dark) !important;
+  color: var(--lzt-text-strong) !important;
+}
+
+html.lzt-old-style .button.primary:hover,
+html.lzt-old-style .button.cta:hover,
+html.lzt-old-style .button.callToAction:hover {
+  background: var(--lzt-green) !important;
+}
+
+html.lzt-old-style .button.red {
+  background: #884444 !important;
+  color: #fff !important;
+}
+
+html.lzt-old-style .button.smallButton {
+  height: 26px !important;
+  line-height: 26px !important;
+  font-size: 12px !important;
+}
+
+html.lzt-old-style .button.full {
+  width: 100% !important;
+  display: block !important;
+}
+
+html.lzt-old-style input.textCtrl,
+html.lzt-old-style textarea.textCtrl,
+html.lzt-old-style select.textCtrl,
+html.lzt-old-style .textCtrl {
+  background: var(--lzt-panel-2) !important;
+  border: 0 !important;
+  border-radius: var(--lzt-btn-radius) !important;
+  color: var(--lzt-text) !important;
+  box-shadow: none !important;
+  font-size: 13px !important;
+}
+
+html.lzt-old-style input.textCtrl:focus,
+html.lzt-old-style textarea.textCtrl:focus,
+html.lzt-old-style .textCtrl:focus {
+  outline: 0 !important;
+  box-shadow: 0 0 0 2px rgba(0, 186, 120, .35) !important;
+}
+
+html.lzt-old-style input::placeholder,
+html.lzt-old-style textarea::placeholder {
+  color: var(--lzt-muted) !important;
+}
+
+html.lzt-old-style #headerMover {
+  max-width: 1076px !important;
+}
+
+html.lzt-old-style .pageContent {
+  display: block !important;
+  position: relative !important;
+}
+
+html.lzt-old-style .sidebar {
+  position: absolute !important;
+  left: 0 !important;
+  top: 0 !important;
+  float: none !important;
+  width: 240px !important;
+  margin: 0 !important;
+  z-index: 2 !important;
+}
+
+html.lzt-old-style .mainContainer {
+  float: right !important;
+  width: 821px !important;
+  padding: 0 20px !important;
+  box-sizing: border-box !important;
+}
+
+html.lzt-old-style .mainContainer .mainContent {
+  width: auto !important;
+}
+
+html.lzt-old-style .discussionList {
+  margin-left: 0 !important;
+}
+
+html.lzt-old-style .sidebarWrapper {
+  background: var(--lzt-panel) !important;
+  border: 0 !important;
+  border-radius: var(--lzt-radius) !important;
+  padding: 15px 20px !important;
+  box-shadow: none !important;
+  margin-bottom: 15px !important;
+}
+
+html.lzt-old-style .sidebarWrapper .top {
+  display: block !important;
+}
+
+html.lzt-old-style .sidebarWrapper .top .button.primary {
+  display: block !important;
+  width: 100% !important;
+  height: 34px !important;
+  line-height: 34px !important;
+  padding: 0 15px !important;
+  border-radius: var(--lzt-btn-radius) !important;
+  background: var(--lzt-green-dark) !important;
+  color: var(--lzt-text-strong) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+html.lzt-old-style .sidebarWrapper .top .button.primary:hover {
+  background: var(--lzt-green) !important;
+}
+
+html.lzt-old-style #NodeListToggle {
+  display: none !important;
+}
+
+html.lzt-old-style #NodeListSection {
+  margin-top: 12px !important;
+}
+
+html.lzt-old-style #NodeListSection.hidden {
+  display: block !important;
+}
+
+html.lzt-old-style .ForumSearch,
+html.lzt-old-style .ForumSearch-inline {
+  margin: 0 0 12px !important;
+}
+
+html.lzt-old-style .ForumSearch-input {
+  width: 100% !important;
+  height: 34px !important;
+  line-height: 34px !important;
+  padding: 0 12px !important;
+  border: 0 !important;
+  border-radius: var(--lzt-btn-radius) !important;
+  background: var(--lzt-panel-2) !important;
+  color: var(--lzt-text) !important;
+  font-size: 13px !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+html.lzt-old-style .generalTabs {
+  margin: 0 0 10px !important;
+  position: relative !important;
+}
+
+html.lzt-old-style .generalTabs li {
+  position: relative !important;
+}
+
+html.lzt-old-style .ForumSearch-inline {
+  position: absolute !important;
+  right: 0 !important;
+  top: 0 !important;
+  width: 36px !important;
+  height: 36px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  border-radius: var(--lzt-btn-radius) !important;
+  background: transparent !important;
+  z-index: 4 !important;
+  transition: width .15s ease !important;
+}
+
+html.lzt-old-style .ForumSearch-inline::before {
+  content: "" !important;
+  position: absolute !important;
+  right: 9px !important;
+  top: 9px !important;
+  width: 18px !important;
+  height: 18px !important;
+  background: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%23949494' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='8' cy='8' r='5.5'/%3E%3Cpath d='M12.2 12.2 16 16'/%3E%3C/svg%3E") center / 18px 18px no-repeat !important;
+  pointer-events: none !important;
+}
+
+html.lzt-old-style .ForumSearch-inline .ForumSearch-input {
+  width: 100% !important;
+  height: 36px !important;
+  padding: 0 !important;
+  opacity: 0 !important;
+  background: transparent !important;
+}
+
+html.lzt-old-style .ForumSearch-inline .ForumSearch-close {
+  display: none !important;
+}
+
+html.lzt-old-style .ForumSearch-inline:focus-within {
+  width: 100% !important;
+  background: var(--lzt-panel-2) !important;
+}
+
+html.lzt-old-style .ForumSearch-inline:focus-within::before {
+  opacity: 0 !important;
+}
+
+html.lzt-old-style .ForumSearch-inline:focus-within .ForumSearch-input {
+  padding: 0 12px !important;
+  opacity: 1 !important;
+}
+
+html.lzt-old-style .nodeList .node .nodeInfo,
+html.lzt-old-style .nodeList .node .nodeText {
+  background: transparent !important;
+}
+
+html.lzt-old-style .nodeList .nodeTitle,
+html.lzt-old-style .nodeList .nodeTitle a {
+  border-radius: var(--lzt-btn-radius) !important;
+  color: var(--lzt-text) !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  line-height: 36px !important;
+  background: transparent !important;
+}
+
+html.lzt-old-style .nodeList .nodeTitle a:hover {
+  background: var(--lzt-panel-2) !important;
+  color: #fff !important;
+}
+
+html.lzt-old-style .nodeList .node.current > .nodeInfo > .nodeText > .nodeTitle > a,
+html.lzt-old-style .nodeList .node .current > div > .nodeTitle > a,
+html.lzt-old-style .nodeList .node.current .nodeTitle > a {
+  background: var(--lzt-panel-2) !important;
+  color: var(--lzt-green) !important;
+  font-weight: 600 !important;
+}
+
+html.lzt-old-style .categoryText,
+html.lzt-old-style .categoryNodeInfo .nodeTitle,
+html.lzt-old-style .nodeList .categoryStrip .nodeTitle a {
+  color: var(--lzt-muted) !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+}
+
+html.lzt-old-style .categoryNodeInfo {
+  margin: 18px 0 8px !important;
+}
+
+html.lzt-old-style .subForumList,
+html.lzt-old-style .subForumList li,
+html.lzt-old-style .subForumList a {
+  color: var(--lzt-muted) !important;
+  font-size: 12px !important;
+}
+
+html.lzt-old-style .NodeSvgIcon,
+html.lzt-old-style .nodeIcon,
+html.lzt-old-style .nodeThreadIcon {
+  color: #505050 !important;
+  opacity: 1 !important;
+}
+
+html.lzt-old-style .pinnedLinksBlock {
+  display: none !important;
+}
+
+html.lzt-old-style .aboveThreadList {
+  background: var(--lzt-panel) !important;
+  border: 0 !important;
+  border-radius: var(--lzt-radius) !important;
+  box-shadow: none !important;
+  margin: 0 0 15px !important;
+}
+
+html.lzt-old-style .DiscussionListOptions {
+  padding: 0 !important;
+}
+
+html.lzt-old-style .chosen-container,
+html.lzt-old-style .chosen-container-single,
+html.lzt-old-style .chosen-single {
+  background: var(--lzt-panel-2) !important;
+  border: 0 !important;
+  border-radius: var(--lzt-btn-radius) !important;
+  color: var(--lzt-text) !important;
+  box-shadow: none !important;
+  height: 34px !important;
+  line-height: 34px !important;
+}
+
+html.lzt-old-style .chosen-single span {
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style .chosen-container .chosen-drop {
+  background: var(--lzt-panel) !important;
+  border: 1px solid var(--lzt-border-2) !important;
+  border-radius: var(--lzt-btn-radius) !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .45) !important;
+}
+
+html.lzt-old-style .chosen-container .chosen-single {
+  position: relative !important;
+  padding-right: 26px !important;
+}
+
+html.lzt-old-style .chosen-container .chosen-single > div {
+  position: absolute !important;
+  right: 10px !important;
+  top: 50% !important;
+  width: 0 !important;
+  height: 0 !important;
+  margin: 0 !important;
+  transform: translateY(-50%) !important;
+  border-left: 4px solid transparent !important;
+  border-right: 4px solid transparent !important;
+  border-top: 5px solid var(--lzt-muted) !important;
+  background: none !important;
+  overflow: visible !important;
+}
+
+html.lzt-old-style .chosen-container .chosen-single > div b {
+  display: none !important;
+}
+
+html.lzt-old-style .chosen-container .chosen-results li {
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style .chosen-container .chosen-results li.highlighted {
+  background: var(--lzt-green-dark) !important;
+  color: #fff !important;
+}
+
+html.lzt-old-style .discussionList {
+  background: transparent !important;
+  border-radius: 0 !important;
+}
+
+html.lzt-old-style .forum_view .forumModerators {
+  background: var(--lzt-panel) !important;
+  border-color: var(--lzt-panel) !important;
+}
+
+html.lzt-old-style .forum_view .aboveThread-main {
+  border-color: var(--lzt-panel) !important;
+}
+
+html.lzt-old-style .forum_view .discussionList {
+  border-color: transparent !important;
+}
+
+html.lzt-old-style .forum_view .threadListHeader {
+  background: transparent !important;
+}
+
+html.lzt-old-style .aboveThreadTop {
+  display: none !important;
+}
+
+html.lzt-old-style .aboveThreadList {
+  padding: 10px 15px !important;
+  margin: 0 0 12px !important;
+  background: var(--lzt-panel) !important;
+  border: 0 !important;
+  border-radius: var(--lzt-radius) !important;
+  box-shadow: none !important;
+}
+
+html.lzt-old-style .discussionListItem {
+  background: var(--lzt-panel) !important;
+  border: 0 !important;
+  border-radius: var(--lzt-radius) !important;
+  box-shadow: none !important;
+  margin: 0 0 12px !important;
+  transition: background .15s !important;
+}
+
+html.lzt-old-style .discussionListItem:hover {
+  background: var(--lzt-panel-2) !important;
+}
+
+html.lzt-old-style .discussionListItem--Wrapper,
+html.lzt-old-style .threadMain,
+html.lzt-old-style .threadMessage,
+html.lzt-old-style .threadMessage .quoteContainer {
+  background: transparent !important;
+}
+
+html.lzt-old-style .threadItemHeader {
+  display: grid !important;
+  grid-template-columns: 48px auto auto 1fr !important;
+  grid-template-rows: auto auto !important;
+  column-gap: 6px !important;
+  row-gap: 1px !important;
+  align-items: center !important;
+  padding: 12px 16px 8px !important;
+}
+
+html.lzt-old-style .threadItemHeader .headContainer,
+html.lzt-old-style .threadItemHeader .bottomContainer,
+html.lzt-old-style .threadItemHeader .headBlock,
+html.lzt-old-style .threadItemHeader .headBlock > .headItem.linkHeadItem:first-child {
+  display: contents !important;
+}
+
+html.lzt-old-style .threadItemHeader .headBlock > .headItem.linkHeadItem:first-child > .avatar {
+  grid-column: 1 !important;
+  grid-row: 1 / span 2 !important;
+  align-self: start !important;
+  width: 48px !important;
+  height: 48px !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+  overflow: hidden !important;
+}
+
+html.lzt-old-style .threadItemHeader .headBlock > .headItem.linkHeadItem:first-child > .avatar img {
+  width: 48px !important;
+  height: 48px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+}
+
+html.lzt-old-style .threadHeaderTitle {
+  grid-column: 2 / -1 !important;
+  grid-row: 1 !important;
+  align-self: end !important;
+  min-width: 0 !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  line-height: 20px !important;
+}
+
+html.lzt-old-style .threadHeaderTitle a {
+  color: var(--lzt-text-strong) !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  line-height: 20px !important;
+}
+
+html.lzt-old-style .threadHeaderTitle a:hover {
+  color: #fff !important;
+}
+
+html.lzt-old-style .threadItemHeader .headBlock > .headItem.linkHeadItem:first-child > .username {
+  grid-column: 2 !important;
+  grid-row: 2 !important;
+  align-self: start !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  line-height: 18px !important;
+}
+
+html.lzt-old-style .threadItemHeader .headBlock > .headItem.linkHeadItem:first-child > .username::after {
+  content: "•" !important;
+  margin: 0 5px !important;
+  color: var(--lzt-muted) !important;
+  font-weight: 400 !important;
+}
+
+html.lzt-old-style .threadItemHeader .headBlock > a.headItem {
+  grid-column: 3 !important;
+  grid-row: 2 !important;
+  align-self: start !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  color: var(--lzt-muted) !important;
+  font-size: 12px !important;
+  line-height: 18px !important;
+}
+
+html.lzt-old-style .threadItemHeader .headBlock > a.headItem::after {
+  content: "•" !important;
+  margin: 0 5px !important;
+  color: var(--lzt-muted) !important;
+}
+
+html.lzt-old-style .threadItemHeader .headBlock > a.headItem .nodeTitle {
+  color: var(--lzt-muted) !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  line-height: 18px !important;
+}
+
+html.lzt-old-style .threadItemHeader .headBlock > div.headItem {
+  display: none !important;
+}
+
+html.lzt-old-style .threadItemHeader .rightTimeBlock {
+  grid-column: 4 !important;
+  grid-row: 2 !important;
+  align-self: start !important;
+  margin-left: 5px !important;
+  color: var(--lzt-muted) !important;
+  font-size: 12px !important;
+  line-height: 18px !important;
+}
+
+html.lzt-old-style .threadItemHeader .rightTimeBlock::before {
+  content: none !important;
+}
+
+html.lzt-old-style .threadItemHeader .bottomBlock {
+  display: none !important;
+}
+
+html.lzt-old-style .threadItemHeader .headItem,
+html.lzt-old-style .threadItemHeader .headBlock {
+  color: var(--lzt-muted) !important;
+}
+
+html.lzt-old-style .threadMessage .messageText {
+  padding: 8px 16px 12px !important;
+  font-size: 13px !important;
+  line-height: 1.462 !important;
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style .threadMessage .messageText p {
+  margin: 0 0 8px !important;
+}
+
+html.lzt-old-style .threadInfo {
+  padding: 8px 16px 12px !important;
+}
+
+html.lzt-old-style .counter {
+  height: auto !important;
+  padding: 4px 10px !important;
+  border: 0 !important;
+  border-radius: 20px !important;
+  background: var(--lzt-bg) !important;
+  color: var(--lzt-muted) !important;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+  line-height: 18px !important;
+}
+
+html.lzt-old-style .counter .icon,
+html.lzt-old-style .counter i {
+  color: var(--lzt-muted) !important;
+}
+
+html.lzt-old-style .counter:hover {
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style .threadLastPost {
+  padding: 8px 16px 14px !important;
+  border: 0 !important;
+}
+
+html.lzt-old-style .threadLastPost .threadHeaderAvatar,
+html.lzt-old-style .threadLastPost .lastPostAvatar {
+  width: 36px !important;
+  height: 36px !important;
+  margin-right: 10px !important;
+}
+
+html.lzt-old-style .threadLastPost .avatar img {
+  width: 36px !important;
+  height: 36px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+}
+
+html.lzt-old-style .threadLastPost .username {
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
+
+html.lzt-old-style .threadLastPost .threadLastPost--date {
+  color: var(--lzt-muted) !important;
+  font-size: 12px !important;
+}
+
+html.lzt-old-style .threadLastPost blockquote {
+  color: var(--lzt-text) !important;
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+}
+
+html.lzt-old-style .threadSeperator {
+  background: var(--lzt-bg) !important;
+  height: 1px !important;
+}
+
+html.lzt-old-style .prefix,
+html.lzt-old-style .threadNode,
+html.lzt-old-style .contestInfoBadge {
+  border-radius: var(--lzt-btn-radius) !important;
+  font-size: 11.5px !important;
+  font-weight: 600 !important;
+  line-height: 18px !important;
+  padding: 0 .6em !important;
+}
+
+html.lzt-old-style #content.thread_view,
+html.lzt-old-style #content.thread_view .pageWidth,
+html.lzt-old-style #content.thread_view .pageContent {
+  background: transparent !important;
+}
+
+html.lzt-old-style .titleBar {
+  background: var(--lzt-panel) !important;
+  border: 0 !important;
+  border-radius: var(--lzt-radius) !important;
+  padding: 15px 20px !important;
+  margin: 0 0 15px !important;
+  box-shadow: none !important;
+}
+
+html.lzt-old-style .titleThreadGroup h1,
+html.lzt-old-style .titleBar h1 {
+  color: var(--lzt-text) !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  line-height: 28px !important;
+}
+
+html.lzt-old-style #pageDescription {
+  color: var(--lzt-muted) !important;
+  font-size: 13px !important;
+  line-height: 20px !important;
+}
+
+html.lzt-old-style #pageDescription .username a,
+html.lzt-old-style #pageDescription .username {
+  color: var(--lzt-muted) !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+}
+
+html.lzt-old-style form.section {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+html.lzt-old-style #content.thread_view .messageList {
+  background: var(--lzt-panel) !important;
+  border: 0 !important;
+  border-radius: var(--lzt-radius) !important;
+  box-shadow: none !important;
+}
+
+html.lzt-old-style .messageList > .message,
+html.lzt-old-style .message.firstPost {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+  padding: 15px 20px !important;
+}
+
+html.lzt-old-style .messageList > .message + .message {
+  border-top: 1px solid var(--lzt-border) !important;
+}
+
+html.lzt-old-style .message {
+  display: flow-root !important;
+}
+
+html.lzt-old-style .messageUserInfo {
+  float: left !important;
+  width: 50px !important;
+}
+
+html.lzt-old-style .messageUserInfo .avatarUserBadges {
+  display: none !important;
+}
+
+html.lzt-old-style .messageUserBlock,
+html.lzt-old-style .avatarHolder {
+  width: 50px !important;
+  height: 50px !important;
+}
+
+html.lzt-old-style .messageUserBlock .avatar,
+html.lzt-old-style .avatarHolder .avatar {
+  width: 50px !important;
+  height: 50px !important;
+}
+
+html.lzt-old-style .messageUserBlock .avatar img,
+html.lzt-old-style .avatarHolder .avatar img {
+  width: 50px !important;
+  height: 50px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+}
+
+html.lzt-old-style .messageInfo {
+  margin-left: 65px !important;
+  padding-left: 0 !important;
+}
+
+html.lzt-old-style .messageHeadersControlsBlock {
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+}
+
+html.lzt-old-style .messageHeadersControlsBlock .postActionButton {
+  margin-left: auto !important;
+  flex: 0 0 auto !important;
+}
+
+html.lzt-old-style .userText {
+  margin: 0 0 8px !important;
+  gap: 8px !important;
+  color: var(--lzt-muted) !important;
+  font-size: 12px !important;
+  line-height: 20px !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+
+html.lzt-old-style .userText .username.poster {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+html.lzt-old-style .userText .messageDateHeader,
+html.lzt-old-style .userText .messageDateHeader time {
+  color: var(--lzt-muted) !important;
+  font-size: 12px !important;
+}
+
+html.lzt-old-style .userText .userStatus,
+html.lzt-old-style .userText .userCounters {
+  display: none !important;
+}
+
+html.lzt-old-style .messageContent {
+  color: var(--lzt-text) !important;
+  font-size: 13px !important;
+}
+
+html.lzt-old-style blockquote.messageText {
+  padding: 0 !important;
+  color: var(--lzt-text) !important;
+  font-size: 13px !important;
+  line-height: 1.462 !important;
+}
+
+html.lzt-old-style .messageMeta {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  margin-top: 10px !important;
+  color: var(--lzt-muted) !important;
+}
+
+html.lzt-old-style .messageMeta .privateControls,
+html.lzt-old-style .messageMeta .publicControls {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+}
+
+html.lzt-old-style .privateControls .messageDateInBottom,
+html.lzt-old-style .privateControls .messageDateInBottom time {
+  color: var(--lzt-muted) !important;
+  font-size: 12px !important;
+}
+
+html.lzt-old-style .publicControls .item,
+html.lzt-old-style .publicControls .control {
+  color: var(--lzt-muted) !important;
+  font-size: 13px !important;
+}
+
+html.lzt-old-style .publicControls .LikeLink {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+}
+
+html.lzt-old-style .publicControls .LikeLink .LikeLabel {
+  display: inline !important;
+  line-height: 1 !important;
+}
+
+html.lzt-old-style .publicControls .item:hover {
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style .postActionButton .dottesStyle,
+html.lzt-old-style .dottesStyle {
+  color: var(--lzt-muted) !important;
+}
+
+html.lzt-old-style .bbCodeBlock.bbCodeHide {
+  background: var(--lzt-panel-2) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style .bbCodeSpoilerContainer {
+  background: var(--lzt-panel-2) !important;
+}
+
+html.lzt-old-style .bbCodeSpoilerContainer .bbCodeSpoilerButton.button {
+  background: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style .bbCodeSpoilerContainer .bbCodeSpoilerButton.button:hover {
+  background: #424242 !important;
+}
+
+html.lzt-old-style .bbCodeSpoilerContainer .bbCodeSpoilerText {
+  background: var(--lzt-panel) !important;
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style .thankAuthorBox {
+  background: var(--lzt-panel-2) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style .thankAuthorDonors,
+html.lzt-old-style .thankAuthorDonorsList,
+html.lzt-old-style .thankAuthorDonorItem {
+  background: var(--lzt-panel) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style .thankAuthorDonorsTitle {
+  background: var(--lzt-border-2) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style .thankAuthorDiscrip,
+html.lzt-old-style .thankAuthorDonorsTitle .description {
+  color: var(--lzt-muted) !important;
+}
+
+html.lzt-old-style .contestThreadBlock,
+html.lzt-old-style .newRaffle-info,
+html.lzt-old-style .marginBlock,
+html.lzt-old-style .TimedContest {
+  background: var(--lzt-panel) !important;
+  border: 1px solid var(--lzt-border) !important;
+  border-radius: var(--lzt-radius) !important;
+  box-shadow: none !important;
+}
+
+html.lzt-old-style .textHeading {
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style a.mention:not(.alertAction) {
+  background: var(--lzt-border-2) !important;
+  box-shadow: none !important;
+  padding: 2px 6px !important;
+}
+
+html.lzt-old-style a.mention:not(.alertAction):hover {
+  background: #424242 !important;
+}
+
+html.lzt-old-style .messageSimpleList a.mention img.avatar,
+html.lzt-old-style .messageList a.mention img.avatar {
+  width: 16px !important;
+  height: 16px !important;
+  min-width: 16px !important;
+  margin: 0 !important;
+}
+
+html.lzt-old-style .messageSimpleList {
+  background: transparent !important;
+  margin-left: 70px !important;
+  width: auto !important;
+  max-width: calc(100% - 70px) !important;
+  box-sizing: border-box !important;
+  padding: 0 !important;
+}
+
+html.lzt-old-style .messageSimpleList .message,
+html.lzt-old-style .messageSimpleList > li {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 10px 0 !important;
+  margin: 0 !important;
+}
+
+html.lzt-old-style .messageSimpleList .messageUserInfo {
+  float: left !important;
+  width: 32px !important;
+}
+
+html.lzt-old-style .messageSimpleList .messageUserBlock,
+html.lzt-old-style .messageSimpleList .avatarHolder,
+html.lzt-old-style .messageSimpleList .avatar,
+html.lzt-old-style .messageSimpleList .avatar img {
+  width: 32px !important;
+  height: 32px !important;
+}
+
+html.lzt-old-style .messageSimpleList .messageInfo {
+  margin-left: 45px !important;
+  padding-left: 0 !important;
+}
+
+html.lzt-old-style .messageSimpleList .comment {
+  display: flow-root !important;
+}
+
+html.lzt-old-style .messageSimpleList .comment > .avatarHolder {
+  float: left !important;
+  width: 32px !important;
+  height: 32px !important;
+}
+
+html.lzt-old-style .messageSimpleList .comment .commentInfo {
+  margin-left: 45px !important;
+}
+
+html.lzt-old-style .messageSimpleList .commentContent {
+  color: var(--lzt-text) !important;
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+}
+
+html.lzt-old-style .messageSimpleList .commentContent > .username.poster {
+  display: inline !important;
+  margin: 0 !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
+
+html.lzt-old-style .messageSimpleList .commentContent .messageText {
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+}
+
+html.lzt-old-style .messageSimpleList .commentControls {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  margin-top: 4px !important;
+  color: var(--lzt-muted) !important;
+  font-size: 12px !important;
+}
+
+html.lzt-old-style .messageSimpleList .commentControls .u-dt,
+html.lzt-old-style .messageSimpleList .commentControls .item {
+  color: var(--lzt-muted) !important;
+  font-size: 12px !important;
+}
+
+html.lzt-old-style .avatarHolder > [class*="avatarUser"] {
+  display: none !important;
+}
+
+html.lzt-old-style .uniqUsernameIcon--custom {
+  display: inline-flex !important;
+  width: 14px !important;
+  height: 14px !important;
+  margin-left: 3px !important;
+  vertical-align: -2px !important;
+}
+
+html.lzt-old-style .uniqUsernameIcon--custom svg,
+html.lzt-old-style .customUniqIcon svg {
+  width: 14px !important;
+  height: 14px !important;
+}
+
+html.lzt-old-style .simpleRedactor.QuickReplyRedactor,
+html.lzt-old-style #QuickReply,
+html.lzt-old-style #QuickReply .simpleRedactor {
+  background: var(--lzt-panel-2) !important;
+  border-color: var(--lzt-border-2) !important;
+  border-radius: var(--lzt-radius) !important;
+  box-shadow: none !important;
+}
+
+html.lzt-old-style #QuickReply .fr-wrapper {
+  background: var(--lzt-panel) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style #QuickReply .lzt-fe-se-extraButtonsContainer {
+  background: var(--lzt-panel) !important;
+}
+
+html.lzt-old-style #QuickReply textarea,
+html.lzt-old-style #QuickReply [contenteditable="true"],
+html.lzt-old-style .QuickReplyRedactor textarea,
+html.lzt-old-style .QuickReplyRedactor [contenteditable="true"] {
+  background: var(--lzt-panel) !important;
+  border-color: var(--lzt-border-2) !important;
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style .PageNav a,
+html.lzt-old-style .pageNav-page,
+html.lzt-old-style .pageNav-jump {
+  width: 30px !important;
+  height: 30px !important;
+  line-height: 30px !important;
+  border-radius: 4px !important;
+  color: var(--lzt-text) !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+html.lzt-old-style .PageNav a.text {
+  border: 1px solid #424242 !important;
+}
+
+html.lzt-old-style .PageNav a.currentPage,
+html.lzt-old-style .pageNav-page--current {
+  background: var(--lzt-green-dark) !important;
+  color: var(--lzt-text-strong) !important;
+  border-color: var(--lzt-green-dark) !important;
+}
+
+html.lzt-old-style .PageNav a:hover,
+html.lzt-old-style .pageNav-page:hover {
+  background: #424242 !important;
+  color: #fff !important;
+}
+
+html.lzt-old-style .pageNavLinkGroup {
+  background: transparent !important;
+  border: 0 !important;
+  padding: 9px 20px !important;
+}
+
+html.lzt-old-style #content.thread_view .pageNavLinkGroup {
+  background: var(--lzt-panel) !important;
+  border-radius: var(--lzt-radius) !important;
+}
+
+html.lzt-old-style .chat2 .chat2-header {
+  background: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style .chat2 .lztng-content-background,
+html.lzt-old-style .chat2 .editor-box-wrapper {
+  background: var(--lzt-panel) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style .chat2 .chat2-message-block {
+  background: var(--lzt-panel-2) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style .menu,
+html.lzt-old-style .Menu,
+html.lzt-old-style .Popup .menu,
+html.lzt-old-style .navPopup,
+html.lzt-old-style .xenOverlay .formOverlay,
+html.lzt-old-style .xenOverlay .sectionMain,
+html.lzt-old-style .overlay,
+html.lzt-old-style .previewContent,
+html.lzt-old-style .tooltipContent {
+  background: var(--lzt-panel) !important;
+  border: 1px solid var(--lzt-border-2) !important;
+  border-radius: var(--lzt-radius) !important;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .5) !important;
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style .menu a:not(.username),
+html.lzt-old-style .Menu a:not(.username),
+html.lzt-old-style .navPopup a:not(.username) {
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style .menu a:not(.username):hover,
+html.lzt-old-style .Menu a:not(.username):hover,
+html.lzt-old-style .navPopup a:not(.username):hover {
+  background: var(--lzt-panel-2) !important;
+  color: #fff !important;
+}
+
+html.lzt-old-style #searchBar .formPopup .secondaryControls,
+html.lzt-old-style .navPopup .alertsTabs,
+html.lzt-old-style .navPopup .alertsTabsWrapper,
+html.lzt-old-style .Menu .secondaryContent {
+  background: var(--lzt-panel) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style .navPopup li.conversationItem,
+html.lzt-old-style .navPopup .listItem.unread {
+  background: var(--lzt-panel-2) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style .navPopup li.conversationItem:hover,
+html.lzt-old-style .navPopup .listItem.PopupItemLink:hover,
+html.lzt-old-style #searchBar .liveHeaderResult--member:hover,
+html.lzt-old-style .blockLinksList a:hover {
+  background: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style .account-menu-sep {
+  background: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style .Menu .menuHeader {
+  background: var(--lzt-panel-2) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style #ConversationsMenu .navigation-header {
+  background: var(--lzt-panel-2) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style #ConversationsMenu::before {
+  border-bottom-color: var(--lzt-panel-2) !important;
+}
+
+html.lzt-old-style #AccountMenu .balanceBlock,
+html.lzt-old-style #AccountMenu .manageItem {
+  background: var(--lzt-panel-2) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style #AccountMenu .manageItem:hover {
+  background: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style #AccountMenu .footerBlock {
+  background: var(--lzt-panel) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style .tippy-box,
+html.lzt-old-style .tippy-box[data-theme~="popup"],
+html.lzt-old-style .xenTooltip,
+html.lzt-old-style .xenTooltip.dark {
+  background: var(--lzt-panel-2) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style #smiliesBox .navigation,
+html.lzt-old-style .redactor_smilies .navigation,
+html.lzt-old-style .simpleRedactor--smiliesBox .smilieContainer {
+  background: var(--lzt-panel) !important;
+}
+
+html.lzt-old-style .Notice .floatingItem,
+html.lzt-old-style .floatingItem,
+html.lzt-old-style .noticeContent {
+  background: var(--lzt-panel) !important;
+  border: 1px solid var(--lzt-border-2) !important;
+  border-radius: var(--lzt-radius) !important;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .45) !important;
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style .Notice .button,
+html.lzt-old-style .Notice .button.primary {
+  background: var(--lzt-border-2) !important;
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style .Notice .button:hover {
+  background: var(--lzt-panel-2) !important;
+  color: #fff !important;
+}
+
+html.lzt-old-style #ThreadCreate {
+  background: var(--lzt-panel) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style #ThreadCreate .notification_rules_block,
+html.lzt-old-style #ThreadCreate .fr-wrapper,
+html.lzt-old-style #ThreadCreate .fr-toolbar {
+  background: var(--lzt-panel-2) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style #ThreadCreate .notification_rules_block .text,
+html.lzt-old-style #ThreadCreate .notification_rules_block .description {
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style #ThreadCreate .fr-resizer {
+  border-bottom-color: transparent !important;
+  box-shadow: none !important;
+}
+
+html.lzt-old-style #ThreadCreate .fr-element {
+  background: transparent !important;
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style .sectionMain,
+html.lzt-old-style .sectionFooter,
+html.lzt-old-style .formOverlay .sectionMain,
+html.lzt-old-style .formRow,
+html.lzt-old-style .ctrlUnit {
+  background: transparent !important;
+  border-color: var(--lzt-border) !important;
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style .formRow + .formRow,
+html.lzt-old-style .ctrlUnit + .ctrlUnit {
+  border-top: 1px solid var(--lzt-border) !important;
+}
+
+html.lzt-old-style .formRow-explain,
+html.lzt-old-style .explain {
+  color: var(--lzt-muted) !important;
+  font-size: 12px !important;
+}
+
+html.lzt-old-style .messageBody,
+html.lzt-old-style .systemMessage,
+html.lzt-old-style .errorOverlay {
+  background: var(--lzt-panel) !important;
+  border-radius: var(--lzt-radius) !important;
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style .alert,
+html.lzt-old-style .notice--info,
+html.lzt-old-style .notice--warning,
+html.lzt-old-style .notice--success,
+html.lzt-old-style .notice--error {
+  background: var(--lzt-panel) !important;
+  border: 1px solid var(--lzt-border-2) !important;
+  border-radius: var(--lzt-radius) !important;
+  color: var(--lzt-text) !important;
+}
+
+html.lzt-old-style .alert--error,
+html.lzt-old-style .notice--error {
+  border-color: #884444 !important;
+}
+
+html.lzt-old-style .alert--success,
+html.lzt-old-style .notice--success {
+  border-color: var(--lzt-green-dark) !important;
+}
+
+html.lzt-old-style .profilePage .section,
+html.lzt-old-style .profilePage .profile_info_block,
+html.lzt-old-style .profilePage .profile_info_row,
+html.lzt-old-style .profilePage .depositContainer,
+html.lzt-old-style .profilePage .registerBlock,
+html.lzt-old-style .profilePage .mast,
+html.lzt-old-style .profilePage .tabs {
+  background: var(--lzt-panel) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style .profilePage .profile_info_row {
+  background: transparent !important;
+  border-top: 1px solid transparent !important;
+}
+
+html.lzt-old-style .profilePage .profile_info_row + .profile_info_row {
+  border-top-color: var(--lzt-border) !important;
+}
+
+html.lzt-old-style .profilePage .messageList > .message,
+html.lzt-old-style .profilePage .messageSimpleList > li,
+html.lzt-old-style .profilePage .profilePoster,
+html.lzt-old-style #ProfilePoster,
+html.lzt-old-style .profilePage .memberTabsSticky,
+html.lzt-old-style .profilePage .pageNavLinkBlock,
+html.lzt-old-style .profilePage .pageNavLinkGroup {
+  background: var(--lzt-panel) !important;
+  border-color: var(--lzt-border) !important;
+}
+
+html.lzt-old-style .profilePage .secondaryContent,
+html.lzt-old-style .profilePage .darkBackground {
+  background: var(--lzt-panel) !important;
+  border-color: var(--lzt-border-2) !important;
+}
+
+html.lzt-old-style .profilePage .messageSimple.message {
+  background: var(--lzt-panel) !important;
+  border-bottom-color: var(--lzt-border) !important;
+}
+
+html.lzt-old-style .profilePage .messageList > .message:hover,
+html.lzt-old-style .profilePage .messageSimpleList > li:hover {
+  background: var(--lzt-panel-2) !important;
+}
+
+html.lzt-old-style footer,
+html.lzt-old-style .footer,
+html.lzt-old-style .footerLegal {
+  background: transparent !important;
+  color: var(--lzt-muted) !important;
+}
+
+html.lzt-old-style body::-webkit-scrollbar {
+  width: 15px !important;
+}
+
+html.lzt-old-style body::-webkit-scrollbar-track {
+  background: var(--lzt-bg) !important;
+}
+
+html.lzt-old-style body::-webkit-scrollbar-thumb {
+  background: var(--lzt-muted) !important;
+  border: 3px solid transparent !important;
+  background-clip: padding-box !important;
+  border-radius: 10px !important;
+}
+
+html.lzt-old-style body::-webkit-scrollbar-thumb:hover {
+  background: #b0b0b0 !important;
+  border: 3px solid transparent !important;
+  background-clip: padding-box !important;
+}
+
+html.lzt-old-style {
+  scrollbar-color: var(--lzt-muted) var(--lzt-bg) !important;
+}
+
+@media (max-width: 900px) {
+  html.lzt-old-style .pageContent {
+    display: block !important;
+  }
+
+  html.lzt-old-style .mainContainer {
+    float: none !important;
+    width: auto !important;
+    padding: 0 !important;
+  }
+
+  html.lzt-old-style .sidebar {
+    position: static !important;
+    width: auto !important;
+    margin: 0 0 15px !important;
+  }
+
+  html.lzt-old-style #NodeListToggle {
+    display: block !important;
+  }
+
+  html.lzt-old-style .sidebarWrapper .top {
+    display: flex !important;
+    gap: 12px !important;
+  }
+
+  html.lzt-old-style .sidebarWrapper .top .button.primary {
+    width: calc(50% - 6px) !important;
+  }
+}

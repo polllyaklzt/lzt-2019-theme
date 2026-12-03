@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "LZT Old Style",
+  "version": "1.0.0",
+  "description": "Возвращает классический тёмный стиль форума LZT.",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "LZT Old Style",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.lolz.team/*", "*://*.zelenka.guru/*"],
+      "css": ["style.css"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "exclude_matches": [
+        "*://*.lolz.team/account/*",
+        "*://*.lolz.team/conversations/*",
+        "*://*.lolz.team/whats-new/*",
+        "*://*.zelenka.guru/account/*",
+        "*://*.zelenka.guru/conversations/*",
+        "*://*.zelenka.guru/whats-new/*"
+      ]
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "lzt-old-style@local",
+      "strict_min_version": "109.0"
+    }
+  }
+}
